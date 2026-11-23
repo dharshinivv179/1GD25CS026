@@ -1,1 +1,3 @@
 some in-progress work
+clear
+some progress work
